@@ -1,5 +1,5 @@
 Welcome to the Adruino-VS wiki!
 
 Pictures of wirings:
-![Arduino wiring](https://ibb.co/fgf4ub)
-![Arduino wiring](https://ibb.co/jJfR7w)
+![Arduino wiring](https://image.ibb.co/dGnTLG/arduino_1.jpg)
+![Arduino wiring](https://image.ibb.co/i0WoLG/arduino_2.jpg)
